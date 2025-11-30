@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- link html code  to the style code -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <!-- header section -->
+    <header>
+        <!-- addsin class to the div -->
+        <div class="logo">Deepanshu<span>.</span></div>
+        <nav class="links">
+            <!-- link all the html files -->
+            <a href="#home">Home</a>
+            <a href="./HTML/about.html">About</a>
+            <a href="./HTML/project.html">Projects</a>
+            <a href="./HTML/skills.html">Skills & Tools</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+    <hr>
+    <br>
+    <br>
+    <!-- home section -->
+    <section id="home">
+        <!-- create 2 div one is for introduction and other is for phototgraph. -->
+        <div class="details">
+            <h1>Hey, I'm <span>Deepanshu Tayal</span></h1>
+            <h2>First-Year B.Tech Student | Future ML Engineer</h2>
+            <p>
+                first-year B.Tech student in Computer Science Engineering (CSE) specialized in Artificial Intelligence & Machine Learning (AIML).
+            </p>
+        </div>
+        <div class="photo">
+         <div class="photos"><img src="./Assets/Photograph.jpg" alt=""></div>
+        </div>
+    </section>
+    <br>
+    <br>
+    <!-- contact section  -->
+    <section id="Contact" class="section">
+            <div>
+            <p> 
+                Want to collaborate on a project, internship, or hackathon?  
+                Feel free to reach out!
+            </p>
+            <br>
+            <!-- making a form -->
+            <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" placeholder="Enter your name" id="name" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="text" placeholder="Enter your email" id="email" required>
+            <br>
+            <label for="message">Message:</label>
+            <textarea name="notice" id="message" placeholder="Write here" required></textarea>
+            <br>
+            <br>
+            <button type="submit" class="button">Send Message</button>
+            <br>
+            <br>
+        </div>
+        <!-- contact details -->
+         <!-- give the same class for all the h2 headings  -->
+        <h2 class="headings">Contact Info</h2>
+        <div class="project">
+            <p><strong>Email:</strong>tayaldeepanshu678@gmail.com</p>
+            <p><strong>Phone No.:</strong>9999*****8</p>
+            <p><strong>Location:</strong>India</p>
+        </div>
+        </form>
+    </section>
+    <hr>
+    <!-- footer section -->
+    <footer>
+        <p>© 2025 Deepanshu Tayal. All rights reserved.</p>
+    </footer>
+</body>
+</html>
