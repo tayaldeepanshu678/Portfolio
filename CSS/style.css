@@ -1,0 +1,147 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    background-color: black;
+    color: white;
+    line-height: 1.5;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1e293b;
+    padding: 1rem;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: inline;
+}
+.logo span{
+    color: blue;
+}
+.links a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 1rem;
+    transition: color 0.2s, border-bottom 0.2s;
+    padding-bottom: 2px;
+    margin: 2px;
+}
+
+.links a:hover {
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+}
+.details{
+    display: block;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+.details h1{
+    font-size: 2.2rem;
+}
+.details h1 span{
+    color: blue;
+}
+.details h2{
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: antiquewhite;
+}
+.details p {
+    /* width: 520px; */
+    margin-bottom: 1.5rem;
+    color: #9ca3af;
+    align-items: center;
+}
+.photo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.photos{
+    width: px;
+    height: 500px;
+    border-radius: 0px;
+    border: 3px solid #38bdf8;
+    display: flex;
+    /* align-items: center; */
+}
+.section{
+    padding: 3rem;
+}
+.headings{
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #38bff8d3;
+    padding-left: 0.8rem;
+}
+label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+    color: #e5e7eb;
+}
+input, textarea {
+    width: 100%;
+    padding: 0.6rem 0.7rem;
+    border-radius: 0.5rem;
+    border: 1px solid #1f2937;
+    background-color: #020617;
+    color: #e5e7eb;
+}
+.button{
+    display: inline-block;
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    border: none;
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: 600;
+    /* cursor: pointer; */
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+/* using pseudo class */
+.button:hover{
+    color: chocolate;
+    background-color: beige;
+    border-bottom: 2px solid aquamarine;
+}
+.c{ 
+    width: px;
+    height: 250px;
+    border-radius: 0px; 
+    border: 3px solid #38bdf8; 
+    display: inline-flex; 
+}
+.project{
+    background-color: #020617;
+    border-radius: 0.75rem;
+    padding: 1.3rem;
+    border: 1px solid #1f2937;
+    margin: 10px;
+}
+.project h3{
+    margin-bottom: 0.7rem;
+    color: #e5e7eb;
+}
+.project p{
+    font-size: 0.95rem;
+}
+.project a{
+    color: blueviolet;
+}
+.project a:hover{
+    color: beige;
+    text-decoration: underline wavy;
+}
+footer{
+    text-align: center;
+}
